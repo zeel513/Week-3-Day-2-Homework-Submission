@@ -1,21 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <title>Great Cliffs of California</title>
     <meta charset="utf-8">
-    
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body id="home">
     <div class="container">
-        
+
         <header>
             <div class="main-header">
                 <div class="logo">
                     <img src="images/logo.png" alt="Great Cliffs Logo" width="125">
                 </div>
-                
+
                 <nav class="main-menu">
                     <ul>
                         <li class="active"><a href="index.html">Home</a></li>
@@ -34,17 +36,22 @@
 
         <main>
             <h1>Introducing California's Greatest Cliffs</h1>
-            
+
             <h2>What is so unique about California cliffs?</h2>
-            <p>California cliffs are one of a kind in the United States where no cliffs are as magnificent and beautiful as them. And California is the only state that have cliffs that fronts all possible environments: sea, river, mountains and canyons. There are four such individual unique cliffs: West Cliff, North Cliff, East Cliff and South Cliff. All offer fantastic overlooking views, recreational areas, camping sites, wildlife watch spots and overnight cabins.</p>
-            
+            <p>California cliffs are one of a kind in the United States where no cliffs are as magnificent and beautiful
+                as them. And California is the only state that have cliffs that fronts all possible environments: sea,
+                river, mountains and canyons. There are four such individual unique cliffs: West Cliff, North Cliff,
+                East Cliff and South Cliff. All offer fantastic overlooking views, recreational areas, camping sites,
+                wildlife watch spots and overnight cabins.</p>
+
             <h2>Where are these cliffs?</h2>
-            <p>Located within a 100 mile radius from Irvine, California, they can be reached by roads easily. The closest cliff to Irvine is West Cliff, which is the most popular and most visited.</p>
+            <p>Located within a 100 mile radius from Irvine, California, they can be reached by roads easily. The
+                closest cliff to Irvine is West Cliff, which is the most popular and most visited.</p>
         </main>
 
         <section>
             <ul id="partners">
-                <li class="partner">
+                <!-- <li class="partner">
                     <img src="images/partners/partner-bustour.png" alt="Partner Bus Tours">
                 </li>
                 <li class="partner">
@@ -61,7 +68,7 @@
                 </li>
                 <li class="partner">
                     <img src="images/partners/partner-tourgroup.png" alt="Partner Tour Group">
-                </li>
+                </li> -->
             </ul>
         </section>
 
@@ -76,9 +83,10 @@
                     <a href="#" class="fa fa-twitter"></a>
                 </div>
             </div>
-            
+
             <div id="disclaimer">
-                <p>This website is designed and created solely for educational purposes only at Westcliff University. All contents are not intended for any commercial gain or use.</p>
+                <p>This website is designed and created solely for educational purposes only at Westcliff University.
+                    All contents are not intended for any commercial gain or use.</p>
             </div>
         </footer>
 
@@ -178,6 +186,34 @@
         currentTime(); //Call currentTime function to display time immediately
 
         setInterval(currentTime, 1000); //Call currentTime function every second
+
+        // Day 2 Homework
+
+        (function () {
+            var partners = [
+                { src: "images/partners/partner-bustour.png", alt: "Partner Bus Tours" },
+                { src: "images/partners/partner-cabinrental.png", alt: "Partner Cabin Rental" },
+                { src: "images/partners/partner-campingadv.png", alt: "Partner Camping Adventure" },
+                { src: "images/partners/partner-collegetours.png", alt: "Partner College Tours" },
+                { src: "images/partners/partner-rentalbike.png", alt: "Partner Bike Rentals" },
+                { src: "images/partners/partner-tourgroup.png", alt: "Partner Tour Group" }
+            ];
+
+            var partnersList = document.getElementById("partners");
+
+            partners.forEach(function (partner) {
+                var li = document.createElement("li");
+                li.className = "partner";
+
+                var img = document.createElement("img");
+                img.src = partner.src;
+                img.alt = partner.alt;
+
+                li.appendChild(img);
+                partnersList.appendChild(li);
+            });
+        })();
     </script>
 </body>
+
 </html>
